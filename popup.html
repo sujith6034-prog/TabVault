@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>TabValut</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">TabValut</div>
+      <input id="search" placeholder="Search sessions..." />
+    </header>
+
+    <section class="controls">
+      <input id="sessionName" placeholder="Session name" />
+      <input id="groupName" placeholder="Group" />
+      <button id="saveBtn">Save Session</button>
+    </section>
+
+    <h3>Sessions</h3>
+    <div id="sessionsList"></div>
+
+    <h3>History Log</h3>
+    <button id="exportHistory">Export History</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

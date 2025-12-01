@@ -1,0 +1,11 @@
+
+body{background:#0b0f14;color:#eee;font-family:Inter;padding:10px}
+input,button{padding:8px;border-radius:8px;margin:4px 0;border:none}
+.card{padding:10px;background:#111;border:1px solid #222;margin:6px 0;border-radius:8px;display:flex;justify-content:space-between}
+.floating{margin:0;padding:0;background:transparent}
+.float-btn{
+  width:48px;height:48px;background:#00ffcc;
+  border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-weight:bold;color:#000;
+  cursor:pointer;box-shadow:0 0 12px rgba(0,255,204,0.5);
+}
